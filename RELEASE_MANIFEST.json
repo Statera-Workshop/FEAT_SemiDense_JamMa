@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_jamma_model.pth",
+      "run": "fm_jamma",
+      "sha256": "b3d4fa70c0589cbda04242a48ace6bc8860f450b45aa6a1d204f43337622ea94",
+      "mb": 3.9
+    }
+  ]
+}
