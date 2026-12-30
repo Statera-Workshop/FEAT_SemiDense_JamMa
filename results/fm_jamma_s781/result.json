@@ -1,0 +1,31 @@
+{
+  "model": "fm_jamma_s781",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "cells_within_3px",
+  "value": 0.9904094338417053,
+  "baseline": 0.04376717284321785,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2438
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 19:20:07",
+  "extra": {
+    "params": 967217,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 781,
+    "bs": 8,
+    "simple_reference": 0.04376717284321785,
+    "train_min": 6.5,
+    "peak_vram_gb": 1.22,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.8225791475176811,
+  "last10_loss": 0.6338398520151775,
+  "steps": 6000,
+  "gpu_h": 0.109,
+  "end": "2026-12-30 19:26:39"
+}
